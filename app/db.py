@@ -1,3 +1,4 @@
+# library imports
 import sqlite3
 
 # Path to the database file
